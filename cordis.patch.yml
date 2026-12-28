@@ -1,0 +1,5 @@
+# Mounts the sticky-note wall: the Host half owns durable note storage and the
+# Remote contract, the Client half renders the sidebar entry and the panel.
+- insert:
+    - id: sticky-notes
+      name: 'dsh-plugin-sticky-notes'
