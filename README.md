@@ -19,15 +19,15 @@ Requires DeepSeek Harness **0.4.0-rc.1** or another 0.4.x release (tested on 0.4
 **CLI / 命令行**
 
 ```sh
-dsh plugin --profile web add github:coding-lin/sticky-notes
+dsh plugin --profile web add -w github:coding-lin/sticky-notes
 # or
-dsh plugin --profile web add https://github.com/coding-lin/sticky-notes
+dsh plugin --profile web add -w https://github.com/coding-lin/sticky-notes
 ```
 
 Pin a specific commit for reproducible installs and updates:
 
 ```sh
-dsh plugin --profile web add github:coding-lin/sticky-notes#<40-char-commit>
+dsh plugin --profile web add -w github:coding-lin/sticky-notes#<40-char-commit>
 ```
 
 ## Features / 功能
@@ -56,7 +56,7 @@ dsh plugin --profile web add github:coding-lin/sticky-notes#<40-char-commit>
 Use **Settings → Plugins** (设置 → 插件) to turn off or remove the **便签墙 / Sticky Notes** bundle, or run:
 
 ```sh
-dsh plugin --profile web remove dsh-plugin-sticky-notes
+dsh plugin --profile web remove -w dsh-plugin-sticky-notes
 ```
 
 The note file stays in place; delete `$DSH_HOME/sticky-notes/notes.json` manually to discard the notes.
