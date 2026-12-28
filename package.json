@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-sticky-notes",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "A sticky-note wall in the DeepSeek Harness sidebar: capture ideas, pick a color, pin notes to the agent prompt, and let the agent read and write notes through note_* tools.",
   "license": "MIT",
   "author": "coding-lin",
